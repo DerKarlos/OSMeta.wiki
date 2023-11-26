@@ -1,0 +1,13 @@
+The structure of this project is like an onion or a stack:
+* Loading GLB-Tiles	(O2W: Bevy-Load local/web + Extras for Cars, Select, Web. Cache, "Am web jeder lad für jeden")
+* Manage Tiles		(SceneView: 
+* Control/UI (example)	(Riesenrad, Rollstuhl, Car/Train/Ship, Flieger/Ballon/Zeppelin,…) 
+* Gamification			(Packman, Rennen, … )
+* Metaverse			(VR, MMORPG, TextChat, AudioChat, 
+for the frontend and at the backend:
+* Tile generation (for back- and frontend)
+* Tile server
+* Multiplayer-Server
+
+
+Kollisionen wohin?
