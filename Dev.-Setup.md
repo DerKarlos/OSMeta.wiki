@@ -4,3 +4,6 @@
 - VSCode:  Install "Rust Extention pack"
 
 
+
+### Before releasing:
+- Revert "Enable Fast Compiles"
