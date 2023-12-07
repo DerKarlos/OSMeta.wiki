@@ -15,6 +15,7 @@ Kollisionen wohin?
 
 Useful solutions to be used in/with OSMeta
 - Terrain: https://github.com/kurtkuehnert/terrain_renderer
+- Terrain: https://github.com/Uriopass/Egregoria
 
 Alternatives to Bevy:
 - https://godotengine.org/download/macos/
